@@ -1,0 +1,61 @@
+{
+  "surum": 1,
+  "id": "2026-11-27_nextesy-7e9b",
+  "durum": "hazir",
+  "puan": 67,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 16,
+    "tr": 0,
+    "buyukluk": 8,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "nextesy",
+    "domain": "nextesy.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 9480000,
+      "birim": "EUR",
+      "usd": 10238400
+    },
+    "lider": "Swisscom Ventures",
+    "katilanlar": [
+      "HIAG Beteiligung Holding AG",
+      "Fifth Quarter Ventures",
+      "Look AI Ventures",
+      "Herbert VC"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-11-27T12:37:07.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+      "baslik": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+      "tarih": "Fri, 27 Nov 2026 12:37:07 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "nextesy , a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round to accelerate growth in Switzerland, advance the development of its AI age",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+    },
+    {
+      "metin": "Seed",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+    }
+  ],
+  "olusturma": "2026-11-28T21:41:19.143Z"
+}

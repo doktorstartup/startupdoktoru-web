@@ -1,0 +1,70 @@
+{
+  "surum": 1,
+  "id": "2026-11-27_lampsy-health-0222",
+  "durum": "hazir",
+  "puan": 48,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 4,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "Lampsy Health",
+    "domain": "lampsyhealth.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 1100000,
+      "birim": "EUR",
+      "usd": 1188000
+    },
+    "lider": "Fundação Ageas",
+    "katilanlar": [
+      "Portugal Ventures",
+      "João Miguel Maia",
+      "Susana de Sousa",
+      "Phira Ventures",
+      "Edward Tomordy",
+      "Peter Kirkham",
+      "Ellie Asgari",
+      "Izi Mizrahi",
+      "Toy Ogunkua",
+      "Gesa Reuter",
+      "Angels Way",
+      "Jona Stark"
+    ],
+    "kurucular": [
+      "Vicente Mayer Garção",
+      "Leonor Pereira",
+      "Joana Pinto"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-27T07:24:37.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+      "baslik": "Lisbon&#8217;s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
+      "tarih": "Fri, 27 Nov 2026 07:24:37 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Lampsy Health , a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep, has raised €1.1 million.",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/"
+    }
+  ],
+  "olusturma": "2026-11-28T21:41:19.143Z"
+}

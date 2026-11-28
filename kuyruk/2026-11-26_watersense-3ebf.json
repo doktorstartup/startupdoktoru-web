@@ -1,0 +1,63 @@
+{
+  "surum": 1,
+  "id": "2026-11-26_watersense-3ebf",
+  "durum": "hazir",
+  "puan": 75,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 0,
+    "buyukluk": 7,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "WaterSense",
+    "domain": "watersense.pl",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 5750000,
+      "birim": "EUR",
+      "usd": 6210000
+    },
+    "lider": "Movens Capital",
+    "katilanlar": [
+      "Development (NCBR)"
+    ],
+    "kurucular": [
+      "Filip Budny",
+      "Mateusz Korona",
+      "Kacper Orzeszko"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-26T08:32:22.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/",
+      "baslik": "Warsaw-based WaterSense secures €5.75 million to make sense of Europe’s water using AI and satellite data",
+      "tarih": "Thu, 26 Nov 2026 08:32:22 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "WaterSense , a Warsaw-based DeepTech startup building Europe’s water intelligence infrastructure, has secured €5.75 million in a pre-Seed funding round to scale its technology across Europe.",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/"
+    },
+    {
+      "metin": "pre-Seed",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/"
+    }
+  ],
+  "olusturma": "2026-11-28T21:41:19.143Z"
+}

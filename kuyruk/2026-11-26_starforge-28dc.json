@@ -1,0 +1,62 @@
+{
+  "surum": 1,
+  "id": "2026-11-26_starforge-28dc",
+  "durum": "hazir",
+  "puan": 75,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 0,
+    "buyukluk": 7,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "Starforge",
+    "domain": "starforge.energy",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 6600000,
+      "birim": "EUR",
+      "usd": 7128000
+    },
+    "lider": "AENU",
+    "katilanlar": [
+      "First Momentum Ventures"
+    ],
+    "kurucular": [
+      "Ana Koller",
+      "Jonathan Janssen"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-26T12:14:34.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/",
+      "baslik": "Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors",
+      "tarih": "Thu, 26 Nov 2026 12:14:34 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Starforge , a Munich-based fusion company building smaller fusion reactors on factory production lines rather than one power plant at a time, launched today with a €6.6 million pre-Seed round.",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/"
+    },
+    {
+      "metin": "pre-Seed",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/"
+    }
+  ],
+  "olusturma": "2026-11-28T21:41:19.143Z"
+}

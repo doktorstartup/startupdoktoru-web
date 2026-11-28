@@ -1,0 +1,61 @@
+{
+  "surum": 1,
+  "id": "2026-11-27_korben-2036",
+  "durum": "hazir",
+  "puan": 72,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 16,
+    "tr": 0,
+    "buyukluk": 8,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "Korben",
+    "domain": "korbenforpeople.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 10200000,
+      "birim": "EUR",
+      "usd": 11016000
+    },
+    "lider": "Thierry Andrieux",
+    "katilanlar": [
+      "Seed"
+    ],
+    "kurucular": [
+      "Lucas Goumarre"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-27T10:18:05.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+      "baslik": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+      "tarih": "Fri, 27 Nov 2026 10:18:05 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Korben , a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation.",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/"
+    },
+    {
+      "metin": "Seed",
+      "kaynak_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/"
+    }
+  ],
+  "olusturma": "2026-11-28T21:41:19.143Z"
+}
