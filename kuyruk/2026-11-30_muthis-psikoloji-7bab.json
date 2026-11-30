@@ -1,0 +1,54 @@
+{
+  "surum": 1,
+  "id": "2026-11-30_muthis-psikoloji-7bab",
+  "durum": "hazir",
+  "puan": 58,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 20,
+    "buyukluk": 1,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Müthiş Psikoloji",
+    "domain": "muthispsikoloji.com",
+    "ulke": "TR",
+    "turk": true,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 150000,
+      "birim": "USD",
+      "usd": 150000
+    },
+    "lider": null,
+    "katilanlar": [],
+    "kurucular": [
+      "Yusuf Güleç"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-30T12:40:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/11/30/muthis-psikoloji-5-milyon-dolar-degerleme-uzerinden-150-bin-dolar-yatirim-aldi/",
+      "baslik": "Müthiş Psikoloji, 5 milyon dolar değerleme üzerinden 150 bin dolar yatırım aldı",
+      "tarih": "Mon, 30 Nov 2026 12:40:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Sağlık girişimi Müthiş Psikoloji , 5 milyon dolar değerleme üzerinden 150 bin dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/11/30/muthis-psikoloji-5-milyon-dolar-degerleme-uzerinden-150-bin-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-11-30T16:49:16.606Z"
+}

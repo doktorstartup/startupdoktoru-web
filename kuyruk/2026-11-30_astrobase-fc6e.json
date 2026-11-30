@@ -1,0 +1,63 @@
+{
+  "surum": 1,
+  "id": "2026-11-30_astrobase-fc6e",
+  "durum": "hazir",
+  "puan": 87,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 9,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Astrobase",
+    "domain": "astrobase.in",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 75000000,
+      "birim": "USD",
+      "usd": 75000000
+    },
+    "lider": "Peak XV Partners",
+    "katilanlar": [
+      "Stargazer Fund",
+      "All In Capital"
+    ],
+    "kurucular": [
+      "Neeraj Khandelwal",
+      "Devakumar Thammisetty"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-30T09:30:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/11/30/yeniden-kullanilabilir-roket-ve-roket-motoru-gelistiren-astrobase-75-milyon-dolar-yatirim-aldi/",
+      "baslik": "Yeniden kullanılabilir roket ve roket motoru geliştiren Astrobase, 75 milyon dolar yatırım aldı",
+      "tarih": "Mon, 30 Nov 2026 09:30:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Yeniden kullanılabilir roket ve roket motoru geliştiren Astrobase , 75 milyon dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/11/30/yeniden-kullanilabilir-roket-ve-roket-motoru-gelistiren-astrobase-75-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "metin": "A serisi",
+      "kaynak_url": "https://webrazzi.com/2026/11/30/yeniden-kullanilabilir-roket-ve-roket-motoru-gelistiren-astrobase-75-milyon-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-11-30T16:49:16.606Z"
+}

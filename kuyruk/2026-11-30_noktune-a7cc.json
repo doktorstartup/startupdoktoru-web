@@ -1,0 +1,59 @@
+{
+  "surum": 1,
+  "id": "2026-11-30_noktune-a7cc",
+  "durum": "hazir",
+  "puan": 83,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 20,
+    "buyukluk": 2,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Noktune",
+    "domain": "noktune.com",
+    "ulke": "TR",
+    "turk": true,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 400000,
+      "birim": "USD",
+      "usd": 400000
+    },
+    "lider": null,
+    "katilanlar": [],
+    "kurucular": [
+      "Murat Çelik Cansoy",
+      "Erol Batuhan Özden"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-30T10:43:10.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/11/30/mobil-oyun-studyosu-noktune-400-bin-dolar-yatirim-aldi/",
+      "baslik": "Mobil oyun stüdyosu Noktune, 400 bin dolar yatırım aldı",
+      "tarih": "Mon, 30 Nov 2026 10:43:10 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Mobil oyun stüdyosu Noktune , 400 bin dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/11/30/mobil-oyun-studyosu-noktune-400-bin-dolar-yatirim-aldi/"
+    },
+    {
+      "metin": "pre-seed",
+      "kaynak_url": "https://webrazzi.com/2026/11/30/mobil-oyun-studyosu-noktune-400-bin-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-11-30T16:49:16.606Z"
+}
