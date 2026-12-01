@@ -1,0 +1,59 @@
+{
+  "surum": 1,
+  "id": "2026-12-01_cenotian-d48a",
+  "durum": "hazir",
+  "puan": 78,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 0,
+    "buyukluk": 11,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Cenotian",
+    "domain": "cenotian.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 48000000,
+      "birim": "USD",
+      "usd": 48000000
+    },
+    "lider": "Plural",
+    "katilanlar": [],
+    "kurucular": [
+      "Patric Hellermann",
+      "Shub Bhattacharya"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-01T14:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/",
+      "baslik": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions",
+      "tarih": "Tue, 01 Dec 2026 14:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Cenotian , a market maker for robotics, today announces it has raised $48 million in Pre-Seed funding, led by Plural, to help machine builders take on more projects and factories deploy more automatio",
+      "kaynak_url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/"
+    },
+    {
+      "metin": "Pre-Seed",
+      "kaynak_url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}

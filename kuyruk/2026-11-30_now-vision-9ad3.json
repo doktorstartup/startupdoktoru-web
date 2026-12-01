@@ -1,0 +1,63 @@
+{
+  "surum": 1,
+  "id": "2026-11-30_now-vision-9ad3",
+  "durum": "hazir",
+  "puan": 69,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 0,
+    "buyukluk": 5,
+    "tazelik": 9,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Now Vision",
+    "domain": "nowvision.ai",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 2000000,
+      "birim": "EUR",
+      "usd": 2160000
+    },
+    "lider": "Techshop Capital",
+    "katilanlar": [
+      "CDP Venture Capital through CrossConnect"
+    ],
+    "kurucular": [
+      "Alessandro Tagliamonte",
+      "Aniruddh Loya",
+      "Domenico Cerbone"
+    ],
+    "sektor": null,
+    "tarih": "2026-11-30T10:25:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+      "baslik": "Now Vision secures €2M in pre-seed funding for AI-powered construction site monitoring",
+      "tarih": "Mon, 30 Nov 2026 10:25:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital , with participation from CDP Venture Capital through CrossConnect, its inf",
+      "kaynak_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/"
+    },
+    {
+      "metin": "pre-seed",
+      "kaynak_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}

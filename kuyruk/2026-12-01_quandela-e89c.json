@@ -1,0 +1,76 @@
+{
+  "surum": 1,
+  "id": "2026-12-01_quandela-e89c",
+  "durum": "hazir",
+  "puan": 75,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Quandela",
+    "domain": "quandela.com",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 130000000,
+      "birim": "EUR",
+      "usd": 140400000
+    },
+    "lider": "ALC Capital",
+    "katilanlar": [
+      "Crédit Mutuel Innovation",
+      "Habert Dassault Finance",
+      "King William Street",
+      "Firgun Ventures",
+      "Omnes Capital",
+      "574 Invest",
+      "Bpifrance",
+      "EIC Fund",
+      "Equans"
+    ],
+    "kurucular": [
+      "Niccolo Somaschi",
+      "Valérian Giesz"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-01T07:15:35.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/01/kuantum-bilisim-girisimi-quandela-130-milyon-euro-yatirim-aldi/",
+      "baslik": "Kuantum bilişim girişimi Quandela, 130 milyon euro yatırım aldı",
+      "tarih": "Tue, 01 Dec 2026 14:30:00 +0000"
+    },
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m/",
+      "baslik": "French quantum computing scaleup Quandela raises €130M",
+      "tarih": "Tue, 01 Dec 2026 07:15:35 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Şirketin 130 milyon euroluk yatırım turuna ALC Capital , Firgun Ventures , Equans , Habert Dassault Finance , King William Street ve 574 Invest ortaklaşa liderlik etti.",
+      "kaynak_url": "https://webrazzi.com/2026/12/01/kuantum-bilisim-girisimi-quandela-130-milyon-euro-yatirim-aldi/"
+    },
+    {
+      "metin": "French scaleup Quandela , which builds quantum computers that use particles of light to encode information, has raised €130m in new funding, it said today.",
+      "kaynak_url": "https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}

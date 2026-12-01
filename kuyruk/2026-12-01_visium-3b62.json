@@ -1,0 +1,65 @@
+{
+  "surum": 1,
+  "id": "2026-12-01_visium-3b62",
+  "durum": "hazir",
+  "puan": 51,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 8,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Visium",
+    "domain": "visium.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 9000000,
+      "birim": "USD",
+      "usd": 9000000
+    },
+    "lider": "Columbus Venture Partners",
+    "katilanlar": [
+      "Frontier Car Group",
+      "Peter Lindholm",
+      "Hugging Face",
+      "Peter Sarlin",
+      "QuantumBlack",
+      "Thomas Wolf",
+      "Sam Bourton",
+      "Concentric",
+      "Silo AI"
+    ],
+    "kurucular": [
+      "Alen Arslanagic"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-01T08:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/",
+      "baslik": "Visium raises $9M to scale agentic AI across life sciences and specialty chemicals",
+      "tarih": "Tue, 01 Dec 2026 08:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Lausanne-based AI company Visium has raised $9 million in its first institutional funding round.",
+      "kaynak_url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}

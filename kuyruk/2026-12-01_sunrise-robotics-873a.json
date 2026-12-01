@@ -1,0 +1,61 @@
+{
+  "surum": 1,
+  "id": "2026-12-01_sunrise-robotics-873a",
+  "durum": "hazir",
+  "puan": 61,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 9,
+    "tr": 0,
+    "buyukluk": 10,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Sunrise Robotics",
+    "domain": "sunriserobotics.co",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 40000000,
+      "birim": "USD",
+      "usd": 40000000
+    },
+    "lider": "Plural",
+    "katilanlar": [
+      "InMotion Ventures",
+      "Speedinvest",
+      "Seedcamp",
+      "Tapestry"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-12-01T10:44:39.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+      "baslik": "Sunrise Robotics raises $40M",
+      "tarih": "Tue, 01 Dec 2026 10:44:39 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Sunrise Robotics , a Slovenia-based industrial robotics startup, has raised $40m in a Series A funding round as it looks to help manufacturers address future labour shortages across Europe.",
+      "kaynak_url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/"
+    },
+    {
+      "metin": "Series A",
+      "kaynak_url": "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}

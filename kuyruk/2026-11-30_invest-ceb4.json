@@ -1,0 +1,59 @@
+{
+  "surum": 1,
+  "id": "2026-11-30_invest-ceb4",
+  "durum": "hazir",
+  "puan": 47,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 5,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 12,
+    "tazelik": 9,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Invest",
+    "domain": "investinwomentaskforce.org",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 140000000,
+      "birim": "GBP",
+      "usd": 177800000
+    },
+    "lider": "Barclays",
+    "katilanlar": [
+      "British Business Bank",
+      "Visa Foundation",
+      "Morgan Stanley",
+      "Nationwide",
+      "Aviva",
+      "M&G"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-11-30T13:55:00.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/11/30/invest-in-women-taskforce-raises-ps140m-in-new-funding-amid-investment-drought-in-uk-women-founded-startups/",
+      "baslik": "Invest in Women Taskforce raises £140M in new funding, amid female founder investment drought",
+      "tarih": "Mon, 30 Nov 2026 13:55:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "The Invest in Women Taskforce says it has secured £140m in new funding from the British Business Bank and Northern Gritstone, which backs spinouts from universities in the north of England.",
+      "kaynak_url": "https://tech.eu/2026/11/30/invest-in-women-taskforce-raises-ps140m-in-new-funding-amid-investment-drought-in-uk-women-founded-startups/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}

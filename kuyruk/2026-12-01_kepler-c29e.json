@@ -1,0 +1,71 @@
+{
+  "surum": 1,
+  "id": "2026-12-01_kepler-c29e",
+  "durum": "hazir",
+  "puan": 84,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Kepler",
+    "domain": "kepler.space",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 430000000,
+      "birim": "USD",
+      "usd": 430000000
+    },
+    "lider": "Georgian",
+    "katilanlar": [
+      "Colleges of Applied Arts & Technology Pension Plan",
+      "Business Development Bank of Canada",
+      "Canada Infrastructure Bank",
+      "Export Development Canada",
+      "Maverix Private Equity",
+      "Costanoa Ventures",
+      "RRE Ventures",
+      "IA Ventures",
+      "Deep Nishar",
+      "Vestcor"
+    ],
+    "kurucular": [
+      "Shelly Rao",
+      "Wen Cheng Chong"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-01T11:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/01/uydu-iletisim-teknolojilerine-odaklanan-kepler-430-milyon-dolar-yatirim-aldi/",
+      "baslik": "Uydu iletişim teknolojilerine odaklanan Kepler, 430 milyon dolar yatırım aldı",
+      "tarih": "Tue, 01 Dec 2026 11:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Uydu iletişim teknolojisi geliştiren Kepler , 430 milyon dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/12/01/uydu-iletisim-teknolojilerine-odaklanan-kepler-430-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "metin": "D serisi",
+      "kaynak_url": "https://webrazzi.com/2026/12/01/uydu-iletisim-teknolojilerine-odaklanan-kepler-430-milyon-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-01T23:44:16.380Z"
+}
