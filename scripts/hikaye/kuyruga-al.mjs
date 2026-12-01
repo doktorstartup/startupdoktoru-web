@@ -3,13 +3,18 @@
 //
 // Kullanım: node scripts/hikaye/kuyruga-al.mjs <gorsel.jpg> "<söz>"
 // Hafta:    node scripts/hikaye/kuyruga-al.mjs --klasor ~/Desktop/hikaye-ornekleri/<hafta>   (uret.mjs çıktısı)
+//           Klasörde ust-duzen.mjs çıktısı (ust/NN-ad.jpg, yazı üstte düzen) varsa çizimli sürüm olarak o kullanılır.
 // Liste:    node scripts/hikaye/kuyruga-al.mjs --liste
 // İptal:    node scripts/hikaye/kuyruga-al.mjs --iptal <id>
+//
+// Instagram dönüşümü (2026-12-01): Instagram'da günler "koyu zemin düz yazı" (duz.mjs) ile çizimli sürüm arasında
+// sırayla değişir; her söz Instagram'a tek sürümüyle bir kez çıkar. LinkedIn ve TikTok her gün çizimli sürümü alır.
 import { readFileSync, existsSync } from "node:fs";
 import { randomUUID } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createClient } from "../../node_modules/@supabase/supabase-js/dist/index.mjs";
+import { duzGorseller } from "./duz.mjs";
 
 const KOK = dirname(fileURLToPath(import.meta.url));
 const SAAT = 7; // TR
@@ -26,9 +31,9 @@ const hata = (e) => { if (e) { console.error(e.message); process.exit(1); } };
 
 const [a, b] = process.argv.slice(2);
 if (a === "--liste") {
-  const { data, error } = await db.from("ds_hikaye_kuyruk").select("id, soz, yayin_at, durum, hata").gte("yayin_at", new Date(Date.now() - 3 * 86400000).toISOString()).order("yayin_at");
+  const { data, error } = await db.from("ds_hikaye_kuyruk").select("id, soz, yayin_at, durum, hata, ig_gorsel_yol").gte("yayin_at", new Date(Date.now() - 3 * 86400000).toISOString()).order("yayin_at");
   hata(error);
-  for (const s of data) console.log(`${tr(s.yayin_at)}  ${s.durum.padEnd(9)} ${s.id}  ${s.soz.slice(0, 60)}${s.hata ? `  (${s.hata})` : ""}`);
+  for (const s of data) console.log(`${tr(s.yayin_at)}  ${s.durum.padEnd(9)} IG:${s.ig_gorsel_yol ? "düz    " : "çizimli"} ${s.id}  ${s.soz.slice(0, 60)}${s.hata ? `  (${s.hata})` : ""}`);
   process.exit(0);
 }
 if (a === "--iptal") {
@@ -41,7 +46,10 @@ if (a === "--iptal") {
 const isler =
   a === "--klasor"
     ? JSON.parse(readFileSync(join(b, "sozler.json"), "utf8"))
-        .map((s, i) => [join(b, `${String(i + 1).padStart(2, "0")}-${s.ad}.jpg`), s.soz, s.linkedin])
+        .map((s, i) => {
+          const ad = `${String(i + 1).padStart(2, "0")}-${s.ad}.jpg`;
+          return [existsSync(join(b, "ust", ad)) ? join(b, "ust", ad) : join(b, ad), s.soz, s.linkedin];
+        })
         .filter(([d]) => existsSync(d))
     : [[a, b]];
 if (!a || !b) {
@@ -62,9 +70,18 @@ for (const [dosya, soz, linkedin] of isler) {
     if (t.getTime() > an.getTime() + 30 * 60000 && !gunler.has(gun)) { yayin = t; break; }
   }
 
-  const yol = `hikaye/${randomUUID()}.jpg`;
-  hata((await db.storage.from("paylasim-video").upload(yol, readFileSync(dosya), { contentType: "image/jpeg" })).error);
-  const { data: satir, error: e2 } = await db.from("ds_hikaye_kuyruk").insert({ soz, gorsel_yol: yol, yayin_at: yayin.toISOString(), ...(linkedin ? { linkedin_metin: linkedin, linkedin_at: new Date(yayin.getTime() + LINKEDIN_FARK_DK * 60000).toISOString() } : {}) }).select("id").single();
+  // Bir önceki günün Instagram sürümü çizimliyse bu gün koyu düz yazı, düzse çizimli.
+  const { data: onceki, error: e1 } = await db.from("ds_hikaye_kuyruk").select("ig_gorsel_yol").in("durum", ["bekliyor", "isleniyor", "yayinda"]).lt("yayin_at", yayin.toISOString()).order("yayin_at", { ascending: false }).limit(1);
+  hata(e1);
+  const duz = !!onceki?.length && !onceki[0].ig_gorsel_yol;
+  const yukle = async (veri) => {
+    const y = `hikaye/${randomUUID()}.jpg`;
+    hata((await db.storage.from("paylasim-video").upload(y, veri, { contentType: "image/jpeg" })).error);
+    return y;
+  };
+  const yol = await yukle(readFileSync(dosya));
+  const igYol = duz ? await yukle((await duzGorseller([soz]))[0]) : null;
+  const { data: satir, error: e2 } = await db.from("ds_hikaye_kuyruk").insert({ soz, gorsel_yol: yol, ig_gorsel_yol: igYol, yayin_at: yayin.toISOString(), ...(linkedin ? { linkedin_metin: linkedin, linkedin_at: new Date(yayin.getTime() + LINKEDIN_FARK_DK * 60000).toISOString() } : {}) }).select("id").single();
   hata(e2);
-  console.log(`✓ ${tr(yayin)}${linkedin ? " +LinkedIn" : ""} — ${soz.slice(0, 60)} (${satir.id})`);
+  console.log(`✓ ${tr(yayin)} Instagram: ${duz ? "koyu düz yazı" : "çizimli"}${linkedin ? " +LinkedIn" : ""} — ${soz.slice(0, 60)} (${satir.id})`);
 }

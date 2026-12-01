@@ -440,3 +440,6 @@ alter table public.ds_hikaye_kuyruk
 alter table public.ds_paylasim add column if not exists ig_deneme boolean not null default false;
 
 -- 0059_paylasim_saat_21: paylasim_kuyruga_al saat sabiti 19:00 → 21:00 (migrations/0059 dosyasına bak)
+
+-- 0060_hikaye_ig_gorsel: Instagram söz hikâyesine özel görsel (koyu düz yazı); boşsa gorsel_yol
+alter table public.ds_hikaye_kuyruk add column if not exists ig_gorsel_yol text;

@@ -86,14 +86,14 @@ export async function reelsHikayeleri(simdi = new Date()) {
   return sonuc;
 }
 
-type Soz = { id: string; soz: string; gorsel_yol: string; yayin_at: string; durum: string; container: string | null; container_at: string | null; deneme: number };
+type Soz = { id: string; soz: string; gorsel_yol: string; ig_gorsel_yol: string | null; yayin_at: string; durum: string; container: string | null; container_at: string | null; deneme: number };
 
 // Günlük söz hikâyesi (ds_hikaye_kuyruk, 07:00 TR). Tik başına en fazla bir hikâye, tek aşama.
 export async function sozHikayesi(simdi = new Date()) {
   if (!(await paylasimAktif())) return { pasif: true };
   const { data, error } = await supabaseAdmin
     .from("ds_hikaye_kuyruk")
-    .select("id, soz, gorsel_yol, yayin_at, durum, container, container_at, deneme")
+    .select("id, soz, gorsel_yol, ig_gorsel_yol, yayin_at, durum, container, container_at, deneme")
     .in("durum", ["bekliyor", "isleniyor"])
     .lte("yayin_at", simdi.toISOString())
     .order("yayin_at")
@@ -110,9 +110,10 @@ export async function sozHikayesi(simdi = new Date()) {
   };
   const ig = instagramIstemci(hesap(), token(), (yol) => supabaseAdmin.storage.from(BUCKET).getPublicUrl(yol).data.publicUrl);
   try {
+    // Instagram'a özel sürüm (koyu zemin düz yazı, migration 0060) varsa o atılır; LinkedIn ve TikTok gorsel_yol'u kullanır.
     if (!s.container) {
       if (simdi.getTime() - new Date(s.yayin_at).getTime() > GEC_KALMA_SAAT * 3600000) return yaz({ durum: "atlandi", hata: "Saatinde atılamadı (sistem kapalıydı)." });
-      return yaz({ durum: "isleniyor", container: await ig.hikayeAc(s.gorsel_yol), container_at: simdi.toISOString(), hata: null });
+      return yaz({ durum: "isleniyor", container: await ig.hikayeAc(s.ig_gorsel_yol ?? s.gorsel_yol), container_at: simdi.toISOString(), hata: null });
     }
     const durum = await ig.durum(s.container);
     if (durum === "IN_PROGRESS") {

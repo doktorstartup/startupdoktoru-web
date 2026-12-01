@@ -32,8 +32,10 @@ const veri = async (q) => {
 
 // Söz hikâyesi düzen testi (2026-11-23, Eser onayı): bu günlerde "yazı üstte" düzeni çıktı, diğerleri eski düzen.
 const UST_DUZEN_GUNLERI = ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02"];
-// Business Suite'ten elle okunan referans (2026-11-21, son 90 gün; o dönem hikâyeler Facebook'a da gidiyordu).
-const ESKI_SOZ_HIKAYE_ORTANCA = 950;
+// 2026-12-02'den itibaren Instagram'da günler dönüşümlü: koyu düz yazı (ig_gorsel_yol dolu) / çizimli yazı üstte.
+const DUZ_DENEYI_BASI = "2026-12-02";
+// Business Suite taraması (2026-12-01, 2 Eyl–21 Kas, elle atılan 72 hikâye; çoğu koyu zeminde düz yazı).
+const ESKI_SOZ_HIKAYE_ORTANCA = 900;
 
 // ── yardımcılar ──
 const ortanca = (a) => {
@@ -80,7 +82,7 @@ const olgun = new Date(Date.now() - 48 * 3600000).toISOString(); // 48 saati dol
 const tumVideo = await veri(db.from("ds_sosyal_video").select("platform, video_id, paylasim_id, baslik, yayin_at, sure_sn, metrikler, tutma"));
 const paylasimlar = await veri(db.from("ds_paylasim").select("id, baslik, yayin_at, ai_icerik, ig_deneme"));
 const hikayeler = await veri(db.from("ds_ig_hikaye").select("*").gte("yayin_at", bas));
-const sozler = await veri(db.from("ds_hikaye_kuyruk").select("soz, yayin_at, durum, linkedin_durum, tiktok_durum").gte("yayin_at", bas));
+const sozler = await veri(db.from("ds_hikaye_kuyruk").select("soz, yayin_at, durum, linkedin_durum, tiktok_durum, ig_gorsel_yol").gte("yayin_at", bas));
 const carousel = await veri(db.from("ds_carousel_kuyruk").select("baslik, yayin_at, durum, ig_metrikler").eq("durum", "yayinda"));
 
 // Proje dosyaları: aynı başlıklı birden çok sürüm varsa en son değiştirilen.
@@ -296,7 +298,7 @@ ekle(
 ekle("## 5. Hikâyeler");
 const hk = hikayeler.sort((a, b) => a.yayin_at.localeCompare(b.yayin_at)).map((h) => {
   const soz = h.paylasim_id ? null : sozler.find((s) => gunKey(s.yayin_at) === gunKey(h.yayin_at));
-  const tur = h.paylasim_id ? "Reels paylaşımı" : h.tur === "IMAGE" ? (soz ? (UST_DUZEN_GUNLERI.includes(gunKey(h.yayin_at)) ? "Söz · yazı üstte" : "Söz · eski düzen") : "Görsel") : "Video";
+  const tur = h.paylasim_id ? "Reels paylaşımı" : h.tur === "IMAGE" ? (soz ? (soz.ig_gorsel_yol ? "Söz · koyu düz yazı" : UST_DUZEN_GUNLERI.includes(gunKey(h.yayin_at)) || gunKey(h.yayin_at) >= DUZ_DENEYI_BASI ? "Söz · yazı üstte" : "Söz · eski düzen") : "Görsel") : "Video";
   return { h, tur, soz: soz?.soz };
 });
 ekle(
@@ -314,11 +316,11 @@ ekle(
     ]),
   ),
 );
-for (const t of ["Söz · eski düzen", "Söz · yazı üstte", "Reels paylaşımı"]) {
+for (const t of ["Söz · koyu düz yazı", "Söz · yazı üstte", "Söz · eski düzen", "Reels paylaşımı"]) {
   const a = hk.filter((x) => x.tur === t).map((x) => x.h);
   if (a.length) md.push(`- ${t}: ${a.length} hikâye, ortanca ${n(ortanca(a.map((h) => h.goruntuleme)))} görüntülenme, ileri geçme ${yuzde(ortanca(a.map((h) => h.ileri / h.goruntuleme)))}, çıkış ${yuzde(ortanca(a.map((h) => h.cikis / h.goruntuleme)))}`);
 }
-ekle("", `Karşılaştırma: Kasım öncesi söz hikâyeleri (Business Suite, 90 gün) ortanca ~${ESKI_SOZ_HIKAYE_ORTANCA} görüntülenme — o dönem hikâyeler Facebook'a da gidiyordu ve rakama FB dahil olabilir; API ile atılanlar Facebook'a gitmiyor.`);
+ekle("", `Karşılaştırma: Kasım öncesi söz hikâyeleri (Business Suite, 90 gün) ortanca ~${ESKI_SOZ_HIKAYE_ORTANCA} görüntülenme — çoğu Instagram'ın kendi yazı modunda koyu zemin düz yazıydı ve elle atılmıştı. Eylül–Ekim hikâyeleri Facebook'a gitmediği hâlde ~900 aldığı için fark Facebook'tan değil.`);
 
 // 6) Carousel ve Reels
 ekle("## 6. Carousel ve Reels (aynı saat, 48 saati dolmuş)");
