@@ -1,0 +1,65 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_discovery-loop-855e",
+  "durum": "hazir",
+  "puan": 89,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 16,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Discovery Loop",
+    "domain": "discoveryloop.com",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 1200000000,
+      "birim": "USD",
+      "usd": 1200000000
+    },
+    "lider": null,
+    "katilanlar": [
+      "Google'ın çatı şirketi Alphabet",
+      "Kleiner Perkins",
+      "Doerr Capital",
+      "Lightspeed"
+    ],
+    "kurucular": [
+      "Quoc Le",
+      "Oriol Vinyals"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T12:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/03/yapay-zeka-sirketi-discovery-loop-1-2-milyar-dolar-tohum-yatirim-aldi/",
+      "baslik": "Yapay zeka şirketi Discovery Loop, 1,2 milyar dolar tohum yatırım aldı",
+      "tarih": "Thu, 03 Dec 2026 12:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Yapay zeka şirketi Discovery Loop , 1,2 milyar dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/12/03/yapay-zeka-sirketi-discovery-loop-1-2-milyar-dolar-tohum-yatirim-aldi/"
+    },
+    {
+      "metin": "tohum yatırım",
+      "kaynak_url": "https://webrazzi.com/2026/12/03/yapay-zeka-sirketi-discovery-loop-1-2-milyar-dolar-tohum-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

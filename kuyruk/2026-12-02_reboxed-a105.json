@@ -1,0 +1,58 @@
+{
+  "surum": 1,
+  "id": "2026-12-02_reboxed-a105",
+  "durum": "hazir",
+  "puan": 40,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 5,
+    "tazelik": 9,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Reboxed",
+    "domain": "reboxed.co",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 1100000,
+      "birim": "GBP",
+      "usd": 1397000
+    },
+    "lider": null,
+    "katilanlar": [
+      "ReboxedOS"
+    ],
+    "kurucular": [
+      "Phil Kemish",
+      "Matt Thorne"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-02T09:52:23.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/02/reboxed-raises-ps11m-to-accelerate-the-circular-consumer-electronics-economy/",
+      "baslik": "Reboxed raises £1.1M to accelerate the circular consumer electronics economy",
+      "tarih": "Wed, 02 Dec 2026 09:52:23 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Reboxed , a UK-based refurbished technology company, has closed an oversubscribed £1.1 million funding round, backed by ACF Investors alongside existing shareholders and angel investors.",
+      "kaynak_url": "https://tech.eu/2026/12/02/reboxed-raises-ps11m-to-accelerate-the-circular-consumer-electronics-economy/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

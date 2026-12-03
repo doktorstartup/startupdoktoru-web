@@ -1,0 +1,65 @@
+{
+  "surum": 1,
+  "id": "2026-12-01_kinedb-48a9",
+  "durum": "hazir",
+  "puan": 63,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 0,
+    "buyukluk": 4,
+    "tazelik": 6,
+    "kaynak": 3
+  },
+  "kunye": {
+    "sirket": "KineDB",
+    "domain": "kinedb.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 850000,
+      "birim": "EUR",
+      "usd": 918000
+    },
+    "lider": "Helsinki-based Superhero Capital",
+    "katilanlar": [
+      "Formalize co-CEOs Kristoffer Abell and Jakob Lilholm",
+      "NGL Ventures",
+      "Jussi Pyörre",
+      "Magnus Boye"
+    ],
+    "kurucular": [
+      "Axel Löwenhoff",
+      "Allan Zimmermann"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-01T14:25:22.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "arcticstartup",
+      "url": "https://arcticstartup.com/kinedb-raises-e850k-pre-seed/",
+      "baslik": "Danish KineDB raises pre-seed funding to develop database infrastructure for offline and cloud applications",
+      "tarih": "Tue, 01 Dec 2026 14:25:22 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Copenhagen-based database technology startup KineDB has raised €850,000 in a pre-seed funding round led by Helsinki-based Superhero Capital , with participation from NGL Ventures and angel investors,",
+      "kaynak_url": "https://arcticstartup.com/kinedb-raises-e850k-pre-seed/"
+    },
+    {
+      "metin": "pre-seed",
+      "kaynak_url": "https://arcticstartup.com/kinedb-raises-e850k-pre-seed/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

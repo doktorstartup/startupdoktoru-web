@@ -1,0 +1,65 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_exdeepmind-dc4d",
+  "durum": "hazir",
+  "puan": 66,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 9,
+    "tr": 0,
+    "buyukluk": 10,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Ex-DeepMind",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 40000000,
+      "birim": "USD",
+      "usd": 40000000
+    },
+    "lider": "Plural",
+    "katilanlar": [
+      "European VC",
+      "Nvidia"
+    ],
+    "kurucular": [
+      "Google DeepMind",
+      "Alhussein Fawzi",
+      "Bernardino Romera-Paredes",
+      "Hamza Fawzi"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T14:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+      "baslik": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+      "tarih": "Thu, 03 Dec 2026 14:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Hiverge has now raised $40 million in a Series A funding round led by new investor Plural, the operator-led European VC, with participation from another new investor, Nvidia, which is also a Hiverge c",
+      "kaynak_url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/"
+    },
+    {
+      "metin": "Series A",
+      "kaynak_url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

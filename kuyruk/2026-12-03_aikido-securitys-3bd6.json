@@ -1,0 +1,61 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_aikido-securitys-3bd6",
+  "durum": "hazir",
+  "puan": 65,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Aikido Security’s",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 370000000,
+      "birim": "USD",
+      "usd": 370000000
+    },
+    "lider": "PSG Equity",
+    "katilanlar": [],
+    "kurucular": [
+      "Willem Delbare",
+      "Roeland Delrue",
+      "Felix Garriau",
+      "Madeline Lawrence"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T09:30:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/",
+      "baslik": "Aikido Security’s valuation quadruples to $4BN as raises $370M",
+      "tarih": "Thu, 03 Dec 2026 09:30:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Belgian cybersecurity startup Aikido Security today said it had raised $370m at a $4bn valuation, quadrupling its valuation in less than a year.",
+      "kaynak_url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/"
+    },
+    {
+      "metin": "Series C",
+      "kaynak_url": "https://tech.eu/2026/12/03/aikido-securitys-valuation-quadruples-to-4bn-as-raises-370m/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

@@ -1,0 +1,59 @@
+{
+  "surum": 1,
+  "id": "2026-12-02_retwin-energy-e245",
+  "durum": "hazir",
+  "puan": 47,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 7,
+    "tazelik": 9,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Re-Twin Energy",
+    "domain": "re-twin.energy",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 4500000,
+      "birim": "EUR",
+      "usd": 4860000
+    },
+    "lider": "EnBW New Ventures",
+    "katilanlar": [
+      "Ventic Ventures",
+      "TF H IV"
+    ],
+    "kurucular": [
+      "Mayur Andulkar",
+      "Florian Heise"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-02T09:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/",
+      "baslik": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage",
+      "tarih": "Wed, 02 Dec 2026 09:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Re-Twin Energy , a startup developing AI-powered digital twins for battery energy storage projects, has raised €4.5 million in a funding round led by EnBW New Ventures .",
+      "kaynak_url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

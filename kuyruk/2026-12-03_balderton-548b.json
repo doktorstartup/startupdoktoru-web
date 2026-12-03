@@ -1,0 +1,64 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_balderton-548b",
+  "durum": "hazir",
+  "puan": 68,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 16,
+    "tr": 0,
+    "buyukluk": 10,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Balderton",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 25000000,
+      "birim": "EUR",
+      "usd": 27000000
+    },
+    "lider": "Vsquared",
+    "katilanlar": [
+      "Balderton to scale production of high-temperature superconducting (HTS)",
+      "CDP Venture Capital",
+      "Entropy Industrial",
+      "Connect Ventures",
+      "United Ventures",
+      "Tech4Planet",
+      "Vento"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-12-03T07:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/",
+      "baslik": "Balderton and Vsquared back Italy’s Suprema with €25M for superconducting tape",
+      "tarih": "Thu, 03 Dec 2026 07:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Italian deeptech startup Suprema has raised €25M in a seed funding round co-led by Vsquared and Balderton to scale production of high-temperature superconducting (HTS) tape.",
+      "kaynak_url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/"
+    },
+    {
+      "metin": "seed",
+      "kaynak_url": "https://tech.eu/2026/12/03/balderton-and-vsquared-back-italys-suprema-with-eur25m-for-superconducting-tape/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

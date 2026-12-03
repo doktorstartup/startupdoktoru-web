@@ -1,0 +1,58 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_askel-healthcare-0e8c",
+  "durum": "hazir",
+  "puan": 54,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 9,
+    "tr": 0,
+    "buyukluk": 8,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Askel Healthcare",
+    "domain": "askelhealthcare.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 10000000,
+      "birim": "EUR",
+      "usd": 10800000
+    },
+    "lider": null,
+    "katilanlar": [
+      "European Innovation Council Fund"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-12-03T11:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/",
+      "baslik": "Finnish biodegradable knee implant startup Askel Healthcare raises €10M",
+      "tarih": "Thu, 03 Dec 2026 11:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "A Finnish startup developing a biodegradable implant to repair damaged knee cartilage has raised €10m in a new funding round.",
+      "kaynak_url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/"
+    },
+    {
+      "metin": "Series A",
+      "kaynak_url": "https://tech.eu/2026/12/03/finnish-knee-implant-startup-askel-healthcare-raises-eur10m/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

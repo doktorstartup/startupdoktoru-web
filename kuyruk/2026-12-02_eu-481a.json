@@ -1,0 +1,65 @@
+{
+  "surum": 1,
+  "id": "2026-12-02_eu-481a",
+  "durum": "hazir",
+  "puan": 67,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 16,
+    "tr": 0,
+    "buyukluk": 7,
+    "tazelik": 9,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "EU",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 4000000,
+      "birim": "EUR",
+      "usd": 4320000
+    },
+    "lider": "French VC ISAI",
+    "katilanlar": [
+      "Peugeot family's",
+      "Vireo Ventures",
+      "Kima Ventures"
+    ],
+    "kurucular": [
+      "Isaure Courcenet",
+      "Nicolas Bigotte",
+      "Nicolas Negrilic"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-02T09:54:27.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m/",
+      "baslik": "French EU carbon trading fintech Initiativ raises €4M",
+      "tarih": "Wed, 02 Dec 2026 09:54:27 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "French fintech Initiativ , which is building an online exchange where industrial companies can buy and sell carbon emission allowances, has raised €4m in new funding, it said today.",
+      "kaynak_url": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m/"
+    },
+    {
+      "metin": "seed",
+      "kaynak_url": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

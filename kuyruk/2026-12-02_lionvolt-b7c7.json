@@ -1,0 +1,62 @@
+{
+  "surum": 1,
+  "id": "2026-12-02_lionvolt-b7c7",
+  "durum": "hazir",
+  "puan": 63,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 9,
+    "tr": 0,
+    "buyukluk": 10,
+    "tazelik": 9,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "LionVolt",
+    "domain": "lionvolt.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 31000000,
+      "birim": "EUR",
+      "usd": 33480000
+    },
+    "lider": "Innovation Industries",
+    "katilanlar": [
+      "Brabant Development Agency (BOM)",
+      "TNO"
+    ],
+    "kurucular": [
+      "Kevin Brundish"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-02T09:35:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/",
+      "baslik": "LionVolt raises €31M to drive European battery innovation and manufacturing",
+      "tarih": "Wed, 02 Dec 2026 09:35:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "LionVolt , a battery technology company spun out of the Dutch applied research organisation TNO, has raised €31 million in a Series A funding round to commercialise its proprietary 3D lithium-metal ba",
+      "kaynak_url": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/"
+    },
+    {
+      "metin": "Series A",
+      "kaynak_url": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

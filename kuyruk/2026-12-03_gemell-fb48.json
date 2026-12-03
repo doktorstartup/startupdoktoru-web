@@ -1,0 +1,63 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_gemell-fb48",
+  "durum": "hazir",
+  "puan": 72,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 20,
+    "tr": 0,
+    "buyukluk": 5,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Gemell",
+    "domain": "gemell.io",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "pre-seed",
+    "tutar": {
+      "deger": 1300000,
+      "birim": "EUR",
+      "usd": 1404000
+    },
+    "lider": "Wake Up Capital",
+    "katilanlar": [
+      "Enterprise Ireland",
+      "Gemell’s"
+    ],
+    "kurucular": [
+      "Adam Hankin",
+      "Rathe Hollingum"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T06:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
+      "baslik": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
+      "tarih": "Thu, 03 Dec 2026 06:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Irish deeptech startup Gemell has raised €1.3 million in total pre-seed funding to scale its textile design and visualisation platform, which brings technology rooted in computer gaming and visual eff",
+      "kaynak_url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/"
+    },
+    {
+      "metin": "pre-seed",
+      "kaynak_url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}

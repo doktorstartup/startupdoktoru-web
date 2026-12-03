@@ -1,0 +1,62 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_ora-8099",
+  "durum": "hazir",
+  "puan": 87,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 9,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Ora",
+    "domain": "ora.ai",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 75000000,
+      "birim": "USD",
+      "usd": 75000000
+    },
+    "lider": "İlk aşamada Sequoia Capital",
+    "katilanlar": [
+      "Index Ventures"
+    ],
+    "kurucular": [
+      "Assaf Elovic",
+      "Liad Yosef"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T13:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/03/yapay-zeka-destekli-web-altyapisi-gelistiren-ora-75-milyon-dolar-yatirim-aldi/",
+      "baslik": "Yapay zeka destekli web altyapısı geliştiren Ora, 75 milyon dolar yatırım aldı",
+      "tarih": "Thu, 03 Dec 2026 13:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Yapay zeka destekli web altyapısı geliştiren Ora , toplam 75 milyon dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/12/03/yapay-zeka-destekli-web-altyapisi-gelistiren-ora-75-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "metin": "A serisi",
+      "kaynak_url": "https://webrazzi.com/2026/12/03/yapay-zeka-destekli-web-altyapisi-gelistiren-ora-75-milyon-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-03T16:29:41.919Z"
+}
