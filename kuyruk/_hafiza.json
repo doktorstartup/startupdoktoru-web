@@ -1,9 +1,4 @@
 {"surum":1,"kayitlar":[
-  {"dom":"aurigacyberventures.com","ad":"auriga partners","tarih":"2026-10-29","dosya":"2026-10-29_auriga-partners-3193.json"},
-  {"dom":"nextcommunications.io","ad":"braid","tarih":"2026-10-29","dosya":"2026-10-29_braid-b80e.json"},
-  {"dom":null,"ad":"tool","tarih":"2026-10-29","dosya":"2026-10-29_tool-5175.json"},
-  {"dom":"bleu-robotics.com","ad":"bleu robotics","tarih":"2026-10-29","dosya":"2026-10-29_bleu-robotics-0a4a.json"},
-  {"dom":null,"ad":"strollme","tarih":"2026-10-29","dosya":"2026-10-29_strollme-aaf3.json"},
   {"dom":"easol.com","ad":"easol","tarih":"2026-10-30","dosya":"2026-10-30_easol-0bea.json"},
   {"dom":null,"ad":"kalshi","tarih":"2026-10-30","dosya":"2026-10-30_kalshi-8a4a.json"},
   {"dom":"usetalky.com","ad":"talky","tarih":"2026-10-30","dosya":"2026-10-30_talky-68ea.json"},
@@ -150,5 +145,6 @@
   {"dom":"quandela.com","ad":"quandela","tarih":"2026-12-01","dosya":"2026-12-01_quandela-e89c.json"},
   {"dom":"investinwomentaskforce.org","ad":"invest","tarih":"2026-11-30","dosya":"2026-11-30_invest-ceb4.json"},
   {"dom":"nowvision.ai","ad":"now vision","tarih":"2026-11-30","dosya":"2026-11-30_now-vision-9ad3.json"},
-  {"dom":"kepler.space","ad":"kepler","tarih":"2026-12-01","dosya":"2026-12-01_kepler-c29e.json"}
+  {"dom":"kepler.space","ad":"kepler","tarih":"2026-12-01","dosya":"2026-12-01_kepler-c29e.json"},
+  {"dom":"eon.io","ad":"eon","tarih":"2026-12-02","dosya":"2026-12-02_eon-6a26.json"}
 ]}
