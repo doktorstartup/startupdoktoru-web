@@ -1,0 +1,64 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_nhs-24a6",
+  "durum": "hazir",
+  "puan": 70,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 16,
+    "tr": 0,
+    "buyukluk": 6,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "NHS",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 2390000,
+      "birim": "EUR",
+      "usd": 2581200
+    },
+    "lider": "Eka Ventures",
+    "katilanlar": [
+      "Founders Capital",
+      "Proximo Ventures"
+    ],
+    "kurucular": [
+      "Paul Jewell",
+      "Clinical Safety Officer",
+      "Matt Jennings"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T08:33:54.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
+      "baslik": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
+      "tarih": "Thu, 03 Dec 2026 08:33:54 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising sa",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/"
+    },
+    {
+      "metin": "Seed",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/"
+    }
+  ],
+  "olusturma": "2026-12-04T05:52:21.310Z"
+}

@@ -1,0 +1,65 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_zurichs-planted-31ce",
+  "durum": "hazir",
+  "puan": 58,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 9,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "Zürich’s Planted",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 20000000,
+      "birim": "EUR",
+      "usd": 21600000
+    },
+    "lider": null,
+    "katilanlar": [
+      "Planted has already invested more than €25"
+    ],
+    "kurucular": [
+      "Pascal Bieri",
+      "Lukas Böni",
+      "Eric Stirnemann",
+      "Christoph Jenny",
+      "Judith Wemmer"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T11:07:54.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/",
+      "baslik": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
+      "tarih": "Thu, 03 Dec 2026 11:07:54 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Planted , a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB).",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/"
+    },
+    {
+      "metin": "venture debt",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/"
+    }
+  ],
+  "olusturma": "2026-12-04T05:52:21.310Z"
+}

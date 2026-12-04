@@ -1,0 +1,60 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_cybersecurity-29ca",
+  "durum": "hazir",
+  "puan": 61,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "Cybersecurity",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 342000000,
+      "birim": "EUR",
+      "usd": 369360000
+    },
+    "lider": null,
+    "katilanlar": [],
+    "kurucular": [
+      "Willem Delbare",
+      "Roeland Delrue",
+      "Sem Provoost"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T08:53:47.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
+      "baslik": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
+      "tarih": "Thu, 03 Dec 2026 08:53:47 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Aikido Security , a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation - allegedly making it Europe's most valuable priv",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/"
+    },
+    {
+      "metin": "Series C",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/"
+    }
+  ],
+  "olusturma": "2026-12-04T05:52:21.310Z"
+}

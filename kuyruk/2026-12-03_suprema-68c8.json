@@ -1,0 +1,64 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_suprema-68c8",
+  "durum": "hazir",
+  "puan": 74,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 16,
+    "tr": 0,
+    "buyukluk": 10,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "Suprema",
+    "domain": "suprematape.com",
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 25000000,
+      "birim": "EUR",
+      "usd": 27000000
+    },
+    "lider": "Vsquared Ventures",
+    "katilanlar": [
+      "Balderton Capital"
+    ],
+    "kurucular": [
+      "Andrea Augieri",
+      "Fabio Fabbri",
+      "Francesco Rizzo",
+      "Sustainable Economic Development"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-03T07:00:34.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/",
+      "baslik": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+      "tarih": "Thu, 03 Dec 2026 07:00:34 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Suprema , a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round.",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/"
+    },
+    {
+      "metin": "Seed",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/"
+    }
+  ],
+  "olusturma": "2026-12-04T05:52:21.310Z"
+}

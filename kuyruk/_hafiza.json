@@ -1,10 +1,4 @@
 {"surum":1,"kayitlar":[
-  {"dom":"easol.com","ad":"easol","tarih":"2026-10-30","dosya":"2026-10-30_easol-0bea.json"},
-  {"dom":null,"ad":"kalshi","tarih":"2026-10-30","dosya":"2026-10-30_kalshi-8a4a.json"},
-  {"dom":"usetalky.com","ad":"talky","tarih":"2026-10-30","dosya":"2026-10-30_talky-68ea.json"},
-  {"dom":"wabi.ai","ad":"wabi","tarih":"2026-10-30","dosya":"2026-10-30_wabi-0469.json"},
-  {"dom":"midstream.health","ad":"midstream health","tarih":"2026-10-30","dosya":"2026-10-30_midstream-health-f8e4.json"},
-  {"dom":"serval.com","ad":"serval","tarih":"2026-10-30","dosya":"2026-10-30_serval-8973.json"},
   {"dom":null,"ad":"looking","tarih":"2026-11-02","dosya":"2026-11-02_looking-5506.json"},
   {"dom":null,"ad":"vc creandum","tarih":"2026-11-02","dosya":"2026-11-02_vc-creandum-98a5.json"},
   {"dom":"hypersonica.com","ad":"hypersonica","tarih":"2026-11-02","dosya":"2026-11-02_hypersonica-3545.json"},
@@ -158,5 +152,10 @@
   {"dom":"re-twin.energy","ad":"retwin energy","tarih":"2026-12-02","dosya":"2026-12-02_retwin-energy-e245.json"},
   {"dom":"ora.ai","ad":"ora","tarih":"2026-12-03","dosya":"2026-12-03_ora-8099.json"},
   {"dom":"discoveryloop.com","ad":"discovery loop","tarih":"2026-12-03","dosya":"2026-12-03_discovery-loop-855e.json"},
-  {"dom":"kinedb.com","ad":"kinedb","tarih":"2026-12-01","dosya":"2026-12-01_kinedb-48a9.json"}
+  {"dom":"kinedb.com","ad":"kinedb","tarih":"2026-12-01","dosya":"2026-12-01_kinedb-48a9.json"},
+  {"dom":null,"ad":"zurichs planted","tarih":"2026-12-03","dosya":"2026-12-03_zurichs-planted-31ce.json"},
+  {"dom":null,"ad":"cybersecurity","tarih":"2026-12-03","dosya":"2026-12-03_cybersecurity-29ca.json"},
+  {"dom":null,"ad":"nhs","tarih":"2026-12-03","dosya":"2026-12-03_nhs-24a6.json"},
+  {"dom":null,"ad":"medtech askel healthcare","tarih":"2026-12-03","dosya":"2026-12-03_medtech-askel-healthcare-260d.json"},
+  {"dom":"suprematape.com","ad":"suprema","tarih":"2026-12-03","dosya":"2026-12-03_suprema-68c8.json"}
 ]}

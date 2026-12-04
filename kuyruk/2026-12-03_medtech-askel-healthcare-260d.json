@@ -1,0 +1,54 @@
+{
+  "surum": 1,
+  "id": "2026-12-03_medtech-askel-healthcare-260d",
+  "durum": "hazir",
+  "puan": 55,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 9,
+    "tr": 0,
+    "buyukluk": 8,
+    "tazelik": 12,
+    "kaynak": 6
+  },
+  "kunye": {
+    "sirket": "MedTech Askel Healthcare",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "series-a",
+    "tutar": {
+      "deger": 10000000,
+      "birim": "EUR",
+      "usd": 10800000
+    },
+    "lider": null,
+    "katilanlar": [],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-12-03T08:10:30.000Z"
+  },
+  "dusuk_guven": [],
+  "kaynaklar": [
+    {
+      "ad": "eu-startups",
+      "url": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/",
+      "baslik": "Finnish MedTech Askel Healthcare raises €10 million to advance biodegradable knee cartilage repair implant",
+      "tarih": "Thu, 03 Dec 2026 08:10:30 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Askel Healthcare , a Finnish MedTech company developing a biodegradable knee cartilage repair implant, has closed its Series A funding round at €10 million.",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/"
+    },
+    {
+      "metin": "Series A",
+      "kaynak_url": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/"
+    }
+  ],
+  "olusturma": "2026-12-04T05:52:21.310Z"
+}
