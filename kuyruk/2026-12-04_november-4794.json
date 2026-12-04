@@ -1,0 +1,58 @@
+{
+  "surum": 1,
+  "id": "2026-12-04_november-4794",
+  "durum": "hazir",
+  "puan": 60,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 6,
+    "tr": 0,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "November",
+    "domain": null,
+    "ulke": null,
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 11900000000,
+      "birim": "EUR",
+      "usd": 12852000000
+    },
+    "lider": "Sequoia",
+    "katilanlar": [
+      "Greenoaks"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-12-04T12:51:50.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/",
+      "baslik": "European tech funding nearly doubles to €11.9B in November",
+      "tarih": "Fri, 04 Dec 2026 12:51:50 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "European tech funding rebounded strongly in November, with companies raising €11.9 billion across 267 funding deals, compared with €6 billion across 288 deals in October.",
+      "kaynak_url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/"
+    },
+    {
+      "metin": "Series C",
+      "kaynak_url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/"
+    }
+  ],
+  "olusturma": "2026-12-04T21:57:50.762Z"
+}

@@ -1,0 +1,70 @@
+{
+  "surum": 1,
+  "id": "2026-12-04_machina-games-a56b",
+  "durum": "hazir",
+  "puan": 85,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 0,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 16,
+    "tr": 20,
+    "buyukluk": 7,
+    "tazelik": 12,
+    "kaynak": 5
+  },
+  "kunye": {
+    "sirket": "Machina Games",
+    "domain": "machinagames.xyz",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "seed",
+    "tutar": {
+      "deger": 5250000,
+      "birim": "USD",
+      "usd": 5250000
+    },
+    "lider": null,
+    "katilanlar": [],
+    "kurucular": [
+      "Başar Oğuz"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-04T10:05:19.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/04/mobil-oyun-girisimi-machina-games-525-milyon-dolar-tohum-yatirim-aldi/",
+      "baslik": "Mobil oyun girişimi Machina Games, 5,25 milyon dolar tohum yatırım aldı",
+      "tarih": "Fri, 04 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "ad": "swipeline",
+      "url": "https://swipeline.co/yerli-mobil-oyun-studyosu-machina-games-5-2-milyon-dolar-yatirim-aldi/",
+      "baslik": "Yerli mobil oyun stüdyosu Machina Games, 5.2 milyon dolar yatırım aldı",
+      "tarih": "Fri, 04 Dec 2026 10:05:19 +0000"
+    },
+    {
+      "ad": "tech.eu",
+      "url": "https://tech.eu/2026/12/04/machina-games-raises-525m-to-develop-new-puzzle-game-experiences/",
+      "baslik": "Machina Games raises $5.25M to develop new puzzle game experiences",
+      "tarih": "Fri, 04 Dec 2026 12:06:16 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Mobil bulmaca oyunlarına odaklanan Machina Games , E2VC , Arcadia ve Play Ventures 'ın katılımıyla gerçekleşen tohum yatırım turunda 5,25 milyon dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/mobil-oyun-girisimi-machina-games-525-milyon-dolar-tohum-yatirim-aldi/"
+    },
+    {
+      "metin": "tohum yatırım",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/mobil-oyun-girisimi-machina-games-525-milyon-dolar-tohum-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-04T21:57:50.762Z"
+}

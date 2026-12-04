@@ -1,0 +1,59 @@
+{
+  "surum": 1,
+  "id": "2026-12-04_antidote-health-1834",
+  "durum": "hazir",
+  "puan": 83,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 5,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Antidote Health",
+    "domain": "antidotehealth.com",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "series-b",
+    "tutar": {
+      "deger": 200000000,
+      "birim": "USD",
+      "usd": 200000000
+    },
+    "lider": "Flint Capital",
+    "katilanlar": [],
+    "kurucular": [
+      "David Zlotnik",
+      "Ben Enosh"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-04T14:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/04/antidote-health-12-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi/",
+      "baslik": "Antidote Health, 1,2 milyar dolar değerleme üzerinden 200 milyon dolar yatırım aldı",
+      "tarih": "Fri, 04 Dec 2026 14:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Sağlık girişimi Antidote Health , 200 milyon dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/antidote-health-12-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "metin": "B serisi",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/antidote-health-12-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-04T21:57:50.762Z"
+}

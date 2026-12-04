@@ -1,0 +1,67 @@
+{
+  "surum": 1,
+  "id": "2026-12-04_cognition-40e9",
+  "durum": "hazir",
+  "puan": 69,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 0,
+    "alan_lider": 5,
+    "alan_kurucu": 0,
+    "tur_uygunluk": 6,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Cognition",
+    "domain": "cognition.com",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 3000000000,
+      "birim": "USD",
+      "usd": 3000000000
+    },
+    "lider": "Founders Fund",
+    "katilanlar": [
+      "General Catalyst",
+      "Khosla Ventures",
+      "Lightspeed",
+      "Avenir"
+    ],
+    "kurucular": [],
+    "sektor": null,
+    "tarih": "2026-12-04T07:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/04/cognition-78-milyar-dolar-degerleme-uzerinden-3-milyar-dolarin-uzerinde-yatirim-aldi/",
+      "baslik": "Cognition, 78 milyar dolar değerleme üzerinden 3 milyar doların üzerinde yatırım aldı",
+      "tarih": "Fri, 04 Dec 2026 07:00:00 +0000"
+    },
+    {
+      "ad": "swipeline",
+      "url": "https://swipeline.co/cognition-78-milyar-dolar-degerlemeyle-3-milyar-dolar-yatirim-aldi/",
+      "baslik": "Cognition, 78 milyar dolar değerlemeyle 3 milyar dolar yatırım aldı",
+      "tarih": "Fri, 04 Dec 2026 13:54:59 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Yapay zeka destekli kodlama agent'ı Devin'i geliştiren Cognition , 78 milyar dolar değerleme üzerinden 3 milyar doların üzerinde yatırım aldığını açıkladı .",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/cognition-78-milyar-dolar-degerleme-uzerinden-3-milyar-dolarin-uzerinde-yatirim-aldi/"
+    },
+    {
+      "metin": "Yapay zeka destekli kodlama ajanları geliştiren Cognition , 78 milyar dolar değerleme üzerinden 3 milyar dolardan fazla yatırım aldı.",
+      "kaynak_url": "https://swipeline.co/cognition-78-milyar-dolar-degerlemeyle-3-milyar-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-04T21:57:50.762Z"
+}

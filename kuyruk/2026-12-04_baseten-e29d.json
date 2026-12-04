@@ -1,0 +1,73 @@
+{
+  "surum": 1,
+  "id": "2026-12-04_baseten-e29d",
+  "durum": "hazir",
+  "puan": 84,
+  "puan_kirilimi": {
+    "alan_tutar": 10,
+    "alan_tur": 10,
+    "alan_lider": 5,
+    "alan_kurucu": 5,
+    "tur_uygunluk": 6,
+    "tr": 20,
+    "buyukluk": 12,
+    "tazelik": 12,
+    "kaynak": 4
+  },
+  "kunye": {
+    "sirket": "Baseten",
+    "domain": "baseten.co",
+    "ulke": "TR",
+    "turk": false,
+    "tur_tipi": "bilinmiyor",
+    "tutar": {
+      "deger": 3000000000,
+      "birim": "USD",
+      "usd": 3000000000
+    },
+    "lider": "Sands Capital",
+    "katilanlar": [
+      "Durable Capital Partners",
+      "Wellington Management",
+      "South Park Commons",
+      "Altimeter Capital",
+      "Sapphire Ventures",
+      "Battery Ventures",
+      "General Atlantic",
+      "Sound Ventures",
+      "Spark Capital",
+      "Conviction",
+      "Blackbird",
+      "Diffusion"
+    ],
+    "kurucular": [
+      "Philip Howes",
+      "Pankaj Gupta"
+    ],
+    "sektor": null,
+    "tarih": "2026-12-04T10:00:00.000Z"
+  },
+  "dusuk_guven": [
+    "kurucular",
+    "katilanlar"
+  ],
+  "kaynaklar": [
+    {
+      "ad": "webrazzi",
+      "url": "https://webrazzi.com/2026/12/04/baseten-30-milyar-dolar-degerleme-uzerinden-3-milyar-dolar-yatirim-aldi/",
+      "baslik": "Baseten, 30 milyar dolar değerleme üzerinden 3 milyar dolar yatırım aldı",
+      "tarih": "Fri, 04 Dec 2026 10:00:00 +0000"
+    }
+  ],
+  "alintilar": [
+    {
+      "metin": "Yapay zeka çıkarım platformu Baseten , 3 milyar dolar yatırım aldı.",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/baseten-30-milyar-dolar-degerleme-uzerinden-3-milyar-dolar-yatirim-aldi/"
+    },
+    {
+      "metin": "G serisi",
+      "kaynak_url": "https://webrazzi.com/2026/12/04/baseten-30-milyar-dolar-degerleme-uzerinden-3-milyar-dolar-yatirim-aldi/"
+    }
+  ],
+  "olusturma": "2026-12-04T21:57:50.762Z"
+}
